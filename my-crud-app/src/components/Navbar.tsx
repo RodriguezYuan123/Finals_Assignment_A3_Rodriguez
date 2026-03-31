@@ -1,4 +1,5 @@
 import { NavLink, Link } from "react-router-dom";
+import ThemeSwitcher from "./ThemeSwitcher";
 
 export default function Navbar() {
   return (
@@ -23,6 +24,7 @@ export default function Navbar() {
         >
           Contact
         </NavLink>
+        <ThemeSwitcher />
       </div>
     </nav>
   );

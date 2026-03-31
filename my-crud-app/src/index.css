@@ -13,7 +13,7 @@
 }
 
 /* We will expand this in finals_a2, but let's prepare the structure */
-.theme-midnight {
+body.theme-midnight, .theme-midnight {
   --bg-color: #0f172a;
   --text-color: #f8fafc;
   --surface-color: rgba(30, 41, 59, 0.7);
@@ -22,6 +22,28 @@
   --border-color: rgba(255, 255, 255, 0.1);
   --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
   --navbar-bg: rgba(15, 23, 42, 0.6);
+}
+
+body.theme-emerald, .theme-emerald {
+  --bg-color: #064e3b;
+  --text-color: #ecfdf5;
+  --surface-color: rgba(6, 95, 70, 0.7);
+  --primary-color: #34d399;
+  --secondary-color: #6ee7b7;
+  --border-color: rgba(255, 255, 255, 0.15);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --navbar-bg: rgba(6, 78, 59, 0.6);
+}
+
+body.theme-solarized, .theme-solarized {
+  --bg-color: #fdf6e3;
+  --text-color: #657b83;
+  --surface-color: rgba(238, 232, 213, 0.7);
+  --primary-color: #b58900;
+  --secondary-color: #93a1a1;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --navbar-bg: rgba(253, 246, 227, 0.6);
 }
 
 * {
